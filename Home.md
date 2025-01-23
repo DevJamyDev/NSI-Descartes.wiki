@@ -5,7 +5,7 @@
 ## **Bienvenue sur le Wiki !**
 
 ### **Présentation du repository**
-Ce repository a été créé pour centraliser et partager des ressources autour des cours, universités et écoles proposant NSI (Numérique et Sciences Informatiques). Il s'agit d'un projet collaboratif où chacun peut contribuer à enrichir les contenus et à améliorer les fonctionnalités.
+Ce repository a été créé pour centraliser et partager des ressources autour des cours de NSI, universités et écoles proposant des formations en rapport avec la tech et le digital. Il s'agit d'un projet collaboratif où chacun peut contribuer à enrichir les contenus et à améliorer les fonctionnalités.
 
 ---
 
